@@ -1,0 +1,37 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+certs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Evaluation raw output (copy the final report to docs/EVAL_REPORT.md)
+evaluation/eval_results/
+
+# Local data and dumps
+*.sql.dump
+*.dump
+*.sqlite
+*.db
+my_data.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit local secrets
+.streamlit/secrets.toml
