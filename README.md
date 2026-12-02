@@ -1,4 +1,4 @@
-# SupportDesk Case 1
+# Riverside_Gadget_Support_Desk
 
 A bilingual Streamlit support desk for Riverside Gadgets. Customers can verify orders and ask about shipping or store policy. Staff can review support requests that need human approval.
 
